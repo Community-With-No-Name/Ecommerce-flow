@@ -5,5 +5,6 @@ tsconfig.json
 /women
 /bg
 /cosmetics
-.env
 images.zip
+config.bat
+node_modules
